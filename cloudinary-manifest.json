@@ -334,5 +334,13 @@
     "bytes": 34041438,
     "uploaded": true,
     "uploadedAt": "2026-11-17T07:59:54.146Z"
+  },
+  "videos/DC.mp4": {
+    "url": "https://res.cloudinary.com/sfwod0s3/video/upload/v1795076945/ewebsite/videos/DC.mp4",
+    "public_id": "ewebsite/videos/DC",
+    "resource_type": "video",
+    "bytes": 12879909,
+    "uploaded": true,
+    "uploadedAt": "2026-11-19T08:29:06.481Z"
   }
 }
