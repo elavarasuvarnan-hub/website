@@ -3214,11 +3214,11 @@
                         </div>
                     </a>
                     <a class="contact-detail contact-detail-link" id="resumeBox"
-                        href="works/Elavarasu%20Resume.pdf" target="_blank" rel="noopener noreferrer"
+                        href="works/Elavarasu%20Resume%202026.pdf" target="_blank" rel="noopener noreferrer"
                         aria-label="View Resume">
                         <div class="contact-detail-icon"><i class="fas fa-file-lines"></i></div>
                         <div class="contact-detail-text">
-                            <h5>Elavarasu Resume</h5>
+                            <h5>Elavarasu Resume 2026</h5>
                             <span>View / Download PDF <i class="fas fa-arrow-up-right"
                                     style="font-size: 0.7rem;"></i></span>
                         </div>
@@ -3267,13 +3267,13 @@
         <div class="resume-modal-backdrop" id="resumeModalBackdrop"></div>
         <div class="resume-modal-content">
             <div class="resume-modal-topbar">
-                <div class="resume-modal-title"><i class="fas fa-file-lines"></i><span>Elavarasu — Resume</span>
+                <div class="resume-modal-title"><i class="fas fa-file-lines"></i><span>Elavarasu — Resume 2026</span>
                 </div>
-                <a class="resume-action-btn" id="resumeDownloadBtn" href="works/Elavarasu%20Resume.pdf"
-                    download="Elavarasu-Resume.pdf"><i class="fas fa-download"></i> Download</a>
+                <a class="resume-action-btn" id="resumeDownloadBtn" href="works/Elavarasu%20Resume%202026.pdf"
+                    download="Elavarasu-Resume-2026.pdf"><i class="fas fa-download"></i> Download</a>
                 <button class="resume-action-btn" id="resumeShareBtn" type="button"><i class="fas fa-share-nodes"></i>
                     Share</button>
-                <a class="resume-action-btn icon-only" id="resumeOpenBtn" href="works/Elavarasu%20Resume.pdf"
+                <a class="resume-action-btn icon-only" id="resumeOpenBtn" href="works/Elavarasu%20Resume%202026.pdf"
                     target="_blank" rel="noopener noreferrer" aria-label="Open in new tab"><i
                         class="fas fa-arrow-up-right-from-square"></i></a>
                 <button class="resume-action-btn icon-only" id="resumeCloseBtn" type="button" aria-label="Close"><i
@@ -3473,7 +3473,7 @@
         const resumeCloseBtn = document.getElementById('resumeCloseBtn');
         const resumeBackdrop = document.getElementById('resumeModalBackdrop');
         const resumeShareBtn = document.getElementById('resumeShareBtn');
-        const RESUME_PDF = 'works/Elavarasu%20Resume.pdf';
+        const RESUME_PDF = 'works/Elavarasu%20Resume%202026.pdf';
 
         function openResumeModal() {
             if (!resumeModal) return;
@@ -3501,7 +3501,7 @@
         if (resumeShareBtn) {
             resumeShareBtn.addEventListener('click', async () => {
                 const absoluteUrl = new URL(RESUME_PDF, window.location.href).href;
-                const shareData = { title: 'Elavarasu — Resume', text: 'Check out my resume', url: absoluteUrl };
+                const shareData = { title: 'Elavarasu — Resume 2026', text: 'Check out my resume', url: absoluteUrl };
                 if (navigator.share) {
                     try { await navigator.share(shareData); } catch (err) { /* user cancelled */ }
                 } else if (navigator.clipboard) {
