@@ -350,5 +350,13 @@
     "bytes": 686120,
     "uploaded": true,
     "uploadedAt": "2026-12-02T10:03:25.841Z"
+  },
+  "works/Static.jpg": {
+    "url": "https://res.cloudinary.com/sfwod0s3/image/upload/v1796214076/ewebsite/works/Static.jpg",
+    "public_id": "ewebsite/works/Static",
+    "resource_type": "image",
+    "bytes": 1147076,
+    "uploaded": true,
+    "uploadedAt": "2026-12-02T12:21:16.591Z"
   }
 }
