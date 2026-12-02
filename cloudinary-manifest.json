@@ -342,5 +342,13 @@
     "bytes": 12879909,
     "uploaded": true,
     "uploadedAt": "2026-11-19T08:29:06.481Z"
+  },
+  "works/Event 1(1).jpg": {
+    "url": "https://res.cloudinary.com/sfwod0s3/image/upload/v1796205803/ewebsite/works/Event-11.jpg",
+    "public_id": "ewebsite/works/Event-11",
+    "resource_type": "image",
+    "bytes": 686120,
+    "uploaded": true,
+    "uploadedAt": "2026-12-02T10:03:25.841Z"
   }
 }
